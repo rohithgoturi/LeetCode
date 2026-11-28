@@ -579,6 +579,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 367 | Valid Perfect Square | Easy | [367-valid-perfect-square](./367-valid-perfect-square) |
 | 412 | Fizz Buzz | Easy | [412-fizz-buzz](./412-fizz-buzz) |
 | 486 | Predict The Winner | Medium | [486-predict-the-winner](./486-predict-the-winner) |
+| 507 | Perfect Number | Easy | [507-perfect-number](./507-perfect-number) |
 | 523 | Continuous Subarray Sum | Medium | [523-continuous-subarray-sum](./523-continuous-subarray-sum) |
 | 866 | Rectangle Overlap | Easy | [866-rectangle-overlap](./866-rectangle-overlap) |
 | 909 | Stone Game | Medium | [909-stone-game](./909-stone-game) |
