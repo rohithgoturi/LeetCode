@@ -589,6 +589,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1444 | Number Of Steps To Reduce A Number To Zero | Easy | [1444-number-of-steps-to-reduce-a-number-to-zero](./1444-number-of-steps-to-reduce-a-number-to-zero) |
 | 1501 | Circle And Rectangle Overlapping | Medium | [1501-circle-and-rectangle-overlapping](./1501-circle-and-rectangle-overlapping) |
 | 1522 | Stone Game Iii | Hard | [1522-stone-game-iii](./1522-stone-game-iii) |
+| 1889 | Check If Number Is A Sum Of Powers Of Three | Medium | [1889-check-if-number-is-a-sum-of-powers-of-three](./1889-check-if-number-is-a-sum-of-powers-of-three) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
 | 2083 | Three Divisors | Easy | [2083-three-divisors](./2083-three-divisors) |
 | 2491 | Smallest Even Multiple | Easy | [2491-smallest-even-multiple](./2491-smallest-even-multiple) |
