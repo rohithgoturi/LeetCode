@@ -574,6 +574,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 70 | Climbing Stairs | Easy | [70-climbing-stairs](./70-climbing-stairs) |
 | 202 | Happy Number | Easy | [202-happy-number](./202-happy-number) |
 | 231 | Power Of Two | Easy | [231-power-of-two](./231-power-of-two) |
+| 263 | Ugly Number | Easy | [263-ugly-number](./263-ugly-number) |
 | 326 | Power Of Three | Easy | [326-power-of-three](./326-power-of-three) |
 | 342 | Power Of Four | Easy | [342-power-of-four](./342-power-of-four) |
 | 367 | Valid Perfect Square | Easy | [367-valid-perfect-square](./367-valid-perfect-square) |
