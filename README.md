@@ -399,8 +399,15 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
 | 2083 | Three Divisors | Easy | [2083-three-divisors](./2083-three-divisors) |
+| 2507 | Number Of Common Factors | Easy | [2507-number-of-common-factors](./2507-number-of-common-factors) |
 | 3626 | Smallest Divisible Digit Product I | Easy | [3626-smallest-divisible-digit-product-i](./3626-smallest-divisible-digit-product-i) |
 | 3799 | Unique 3 Digit Even Numbers | Easy | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers) |
+
+## Euclidean Algorithm
+
+| # | Problem Name | Difficulty | Solution |
+|---|---|---|---|
+| 2507 | Number Of Common Factors | Easy | [2507-number-of-common-factors](./2507-number-of-common-factors) |
 
 ## Floyd's Cycle Finding Algorithm
 
@@ -454,6 +461,12 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2121 | Find If Path Exists In Graph | Easy | [2121-find-if-path-exists-in-graph](./2121-find-if-path-exists-in-graph) |
 | 3561 | Remove Methods From Project | Medium | [3561-remove-methods-from-project](./3561-remove-methods-from-project) |
 | 4271 | Find The Degree Of Each Vertex | Easy | [4271-find-the-degree-of-each-vertex](./4271-find-the-degree-of-each-vertex) |
+
+## Greatest Common Divisor
+
+| # | Problem Name | Difficulty | Solution |
+|---|---|---|---|
+| 2507 | Number Of Common Factors | Easy | [2507-number-of-common-factors](./2507-number-of-common-factors) |
 
 ## Greedy
 
@@ -593,6 +606,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
 | 2083 | Three Divisors | Easy | [2083-three-divisors](./2083-three-divisors) |
 | 2491 | Smallest Even Multiple | Easy | [2491-smallest-even-multiple](./2491-smallest-even-multiple) |
+| 2507 | Number Of Common Factors | Easy | [2507-number-of-common-factors](./2507-number-of-common-factors) |
 | 2525 | Count Number Of Distinct Integers After Reverse Operations | Medium | [2525-count-number-of-distinct-integers-after-reverse-operations](./2525-count-number-of-distinct-integers-after-reverse-operations) |
 | 2608 | Count The Digits That Divide A Number | Easy | [2608-count-the-digits-that-divide-a-number](./2608-count-the-digits-that-divide-a-number) |
 | 2679 | Count Distinct Numbers On Board | Easy | [2679-count-distinct-numbers-on-board](./2679-count-distinct-numbers-on-board) |
@@ -670,6 +684,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 |---|---|---|---|
 | 2083 | Three Divisors | Easy | [2083-three-divisors](./2083-three-divisors) |
 | 2491 | Smallest Even Multiple | Easy | [2491-smallest-even-multiple](./2491-smallest-even-multiple) |
+| 2507 | Number Of Common Factors | Easy | [2507-number-of-common-factors](./2507-number-of-common-factors) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
 
 ## Pigeonhole Principle
