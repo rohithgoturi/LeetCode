@@ -157,7 +157,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
-| 67 | Add Binary | Easy | [67-add-binary](./67-add-binary) |
+| 67 | Add Binary | Medium | [67-add-binary](./67-add-binary) |
 | 78 | Subsets | Medium | [78-subsets](./78-subsets) |
 | 136 | Single Number | Easy | [136-single-number](./136-single-number) |
 | 190 | Reverse Bits | Easy | [190-reverse-bits](./190-reverse-bits) |
@@ -389,6 +389,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 803 | Cheapest Flights Within K Stops | Medium | [803-cheapest-flights-within-k-stops](./803-cheapest-flights-within-k-stops) |
 | 909 | Stone Game | Medium | [909-stone-game](./909-stone-game) |
 | 954 | Maximum Sum Circular Subarray | Medium | [954-maximum-sum-circular-subarray](./954-maximum-sum-circular-subarray) |
+| 1013 | Fibonacci Number | Easy | [1013-fibonacci-number](./1013-fibonacci-number) |
 | 1456 | Find The City With The Smallest Number Of Neighbors At A Threshold Distance | Medium | [1456-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](./1456-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | 1522 | Stone Game Iii | Hard | [1522-stone-game-iii](./1522-stone-game-iii) |
 | 3831 | Find X Value Of Array I | Medium | [3831-find-x-value-of-array-i](./3831-find-x-value-of-array-i) |
@@ -583,7 +584,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2 | Add Two Numbers | Medium | [2-add-two-numbers](./2-add-two-numbers) |
 | 12 | Integer To Roman | Medium | [12-integer-to-roman](./12-integer-to-roman) |
 | 13 | Roman To Integer | Easy | [13-roman-to-integer](./13-roman-to-integer) |
-| 67 | Add Binary | Easy | [67-add-binary](./67-add-binary) |
+| 67 | Add Binary | Medium | [67-add-binary](./67-add-binary) |
 | 70 | Climbing Stairs | Easy | [70-climbing-stairs](./70-climbing-stairs) |
 | 202 | Happy Number | Easy | [202-happy-number](./202-happy-number) |
 | 231 | Power Of Two | Easy | [231-power-of-two](./231-power-of-two) |
@@ -597,6 +598,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 523 | Continuous Subarray Sum | Medium | [523-continuous-subarray-sum](./523-continuous-subarray-sum) |
 | 866 | Rectangle Overlap | Easy | [866-rectangle-overlap](./866-rectangle-overlap) |
 | 909 | Stone Game | Medium | [909-stone-game](./909-stone-game) |
+| 1013 | Fibonacci Number | Easy | [1013-fibonacci-number](./1013-fibonacci-number) |
 | 1014 | K Closest Points To Origin | Medium | [1014-k-closest-points-to-origin](./1014-k-closest-points-to-origin) |
 | 1421 | Find Numbers With Even Number Of Digits | Easy | [1421-find-numbers-with-even-number-of-digits](./1421-find-numbers-with-even-number-of-digits) |
 | 1444 | Number Of Steps To Reduce A Number To Zero | Easy | [1444-number-of-steps-to-reduce-a-number-to-zero](./1444-number-of-steps-to-reduce-a-number-to-zero) |
@@ -641,6 +643,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
 | 70 | Climbing Stairs | Easy | [70-climbing-stairs](./70-climbing-stairs) |
+| 1013 | Fibonacci Number | Easy | [1013-fibonacci-number](./1013-fibonacci-number) |
 
 ## Merge Sort
 
@@ -755,6 +758,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 326 | Power Of Three | Easy | [326-power-of-three](./326-power-of-three) |
 | 342 | Power Of Four | Easy | [342-power-of-four](./342-power-of-four) |
 | 486 | Predict The Winner | Medium | [486-predict-the-winner](./486-predict-the-winner) |
+| 1013 | Fibonacci Number | Easy | [1013-fibonacci-number](./1013-fibonacci-number) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
 | 2573 | Remove Nodes From Linked List | Medium | [2573-remove-nodes-from-linked-list](./2573-remove-nodes-from-linked-list) |
 | 3799 | Unique 3 Digit Even Numbers | Easy | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers) |
@@ -778,7 +782,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
-| 67 | Add Binary | Easy | [67-add-binary](./67-add-binary) |
+| 67 | Add Binary | Medium | [67-add-binary](./67-add-binary) |
 | 412 | Fizz Buzz | Easy | [412-fizz-buzz](./412-fizz-buzz) |
 | 682 | Baseball Game | Easy | [682-baseball-game](./682-baseball-game) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
@@ -859,7 +863,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 28 | Find The Index Of The First Occurrence In A String | Easy | [28-find-the-index-of-the-first-occurrence-in-a-string](./28-find-the-index-of-the-first-occurrence-in-a-string) |
 | 49 | Group Anagrams | Medium | [49-group-anagrams](./49-group-anagrams) |
-| 67 | Add Binary | Easy | [67-add-binary](./67-add-binary) |
+| 67 | Add Binary | Medium | [67-add-binary](./67-add-binary) |
 | 125 | Valid Palindrome | Easy | [125-valid-palindrome](./125-valid-palindrome) |
 | 151 | Reverse Words In A String | Medium | [151-reverse-words-in-a-string](./151-reverse-words-in-a-string) |
 | 242 | Valid Anagram | Easy | [242-valid-anagram](./242-valid-anagram) |
