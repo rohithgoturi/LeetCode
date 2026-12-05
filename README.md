@@ -54,6 +54,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1421 | Find Numbers With Even Number Of Digits | Easy | [1421-find-numbers-with-even-number-of-digits](./1421-find-numbers-with-even-number-of-digits) |
 | 1445 | Number Of Sub Arrays Of Size K And Average Greater Than Or Equal To Threshold | Medium | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](./1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | 1468 | Check If N And Its Double Exist | Easy | [1468-check-if-n-and-its-double-exist](./1468-check-if-n-and-its-double-exist) |
+| 1514 | Minimum Value To Get Positive Step By Step Sum | Easy | [1514-minimum-value-to-get-positive-step-by-step-sum](./1514-minimum-value-to-get-positive-step-by-step-sum) |
 | 1522 | Stone Game Iii | Hard | [1522-stone-game-iii](./1522-stone-game-iii) |
 | 1603 | Running Sum Of 1D Array | Easy | [1603-running-sum-of-1d-array](./1603-running-sum-of-1d-array) |
 | 1677 | Matrix Diagonal Sum | Easy | [1677-matrix-diagonal-sum](./1677-matrix-diagonal-sum) |
@@ -707,6 +708,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 303 | Range Sum Query Immutable | Easy | [303-range-sum-query-immutable](./303-range-sum-query-immutable) |
 | 523 | Continuous Subarray Sum | Medium | [523-continuous-subarray-sum](./523-continuous-subarray-sum) |
 | 560 | Subarray Sum Equals K | Medium | [560-subarray-sum-equals-k](./560-subarray-sum-equals-k) |
+| 1514 | Minimum Value To Get Positive Step By Step Sum | Easy | [1514-minimum-value-to-get-positive-step-by-step-sum](./1514-minimum-value-to-get-positive-step-by-step-sum) |
 | 1603 | Running Sum Of 1D Array | Easy | [1603-running-sum-of-1d-array](./1603-running-sum-of-1d-array) |
 
 ## Prim's Algorithm
