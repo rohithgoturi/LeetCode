@@ -11,6 +11,8 @@ class Solution {
             }
         }
 
+        if(i>=word.length()) return word;
+
         
         for(int j = i+1; j<word.length(); j++){
             char c = word.charAt(j);
