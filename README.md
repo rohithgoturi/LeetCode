@@ -61,6 +61,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1706 | Min Cost To Connect All Points | Medium | [1706-min-cost-to-connect-all-points](./1706-min-cost-to-connect-all-points) |
 | 1753 | Path With Minimum Effort | Medium | [1753-path-with-minimum-effort](./1753-path-with-minimum-effort) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
+| 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2210 | Find Target Indices After Sorting Array | Easy | [2210-find-target-indices-after-sorting-array](./2210-find-target-indices-after-sorting-array) |
 | 2231 | Find First Palindromic String In The Array | Easy | [2231-find-first-palindromic-string-in-the-array](./2231-find-first-palindromic-string-in-the-array) |
 | 2254 | Check If Every Row And Column Contains All Numbers | Easy | [2254-check-if-every-row-and-column-contains-all-numbers](./2254-check-if-every-row-and-column-contains-all-numbers) |
@@ -795,6 +796,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 412 | Fizz Buzz | Easy | [412-fizz-buzz](./412-fizz-buzz) |
 | 682 | Baseball Game | Easy | [682-baseball-game](./682-baseball-game) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
+| 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2265 | Partition Array According To Given Pivot | Medium | [2265-partition-array-according-to-given-pivot](./2265-partition-array-according-to-given-pivot) |
 | 2271 | Rearrange Array Elements By Sign | Medium | [2271-rearrange-array-elements-by-sign](./2271-rearrange-array-elements-by-sign) |
 | 2361 | Calculate Digit Sum Of A String | Easy | [2361-calculate-digit-sum-of-a-string](./2361-calculate-digit-sum-of-a-string) |
@@ -889,6 +891,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
 | 1894 | Merge Strings Alternately | Easy | [1894-merge-strings-alternately](./1894-merge-strings-alternately) |
 | 2128 | Reverse Prefix Of Word | Easy | [2128-reverse-prefix-of-word](./2128-reverse-prefix-of-word) |
+| 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2231 | Find First Palindromic String In The Array | Easy | [2231-find-first-palindromic-string-in-the-array](./2231-find-first-palindromic-string-in-the-array) |
 | 2361 | Calculate Digit Sum Of A String | Easy | [2361-calculate-digit-sum-of-a-string](./2361-calculate-digit-sum-of-a-string) |
 | 3349 | Maximum Length Substring With Two Occurrences | Easy | [3349-maximum-length-substring-with-two-occurrences](./3349-maximum-length-substring-with-two-occurrences) |
