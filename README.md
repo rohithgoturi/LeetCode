@@ -890,6 +890,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1567 | Maximum Number Of Vowels In A Substring Of Given Length | Medium | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](./1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
 | 1894 | Merge Strings Alternately | Easy | [1894-merge-strings-alternately](./1894-merge-strings-alternately) |
+| 1954 | Replace All Digits With Characters | Easy | [1954-replace-all-digits-with-characters](./1954-replace-all-digits-with-characters) |
 | 2128 | Reverse Prefix Of Word | Easy | [2128-reverse-prefix-of-word](./2128-reverse-prefix-of-word) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2231 | Find First Palindromic String In The Array | Easy | [2231-find-first-palindromic-string-in-the-array](./2231-find-first-palindromic-string-in-the-array) |
