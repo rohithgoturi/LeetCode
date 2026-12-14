@@ -35,6 +35,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 303 | Range Sum Query Immutable | Easy | [303-range-sum-query-immutable](./303-range-sum-query-immutable) |
 | 347 | Top K Frequent Elements | Medium | [347-top-k-frequent-elements](./347-top-k-frequent-elements) |
 | 349 | Intersection Of Two Arrays | Easy | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
+| 350 | Intersection Of Two Arrays Ii | Easy | [350-intersection-of-two-arrays-ii](./350-intersection-of-two-arrays-ii) |
 | 454 | 4Sum Ii | Medium | [454-4sum-ii](./454-4sum-ii) |
 | 486 | Predict The Winner | Medium | [486-predict-the-winner](./486-predict-the-winner) |
 | 503 | Next Greater Element Ii | Medium | [503-next-greater-element-ii](./503-next-greater-element-ii) |
@@ -115,6 +116,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 167 | Two Sum Ii Input Array Is Sorted | Medium | [167-two-sum-ii-input-array-is-sorted](./167-two-sum-ii-input-array-is-sorted) |
 | 209 | Minimum Size Subarray Sum | Medium | [209-minimum-size-subarray-sum](./209-minimum-size-subarray-sum) |
 | 349 | Intersection Of Two Arrays | Easy | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
+| 350 | Intersection Of Two Arrays Ii | Easy | [350-intersection-of-two-arrays-ii](./350-intersection-of-two-arrays-ii) |
 | 367 | Valid Perfect Square | Easy | [367-valid-perfect-square](./367-valid-perfect-square) |
 | 1468 | Check If N And Its Double Exist | Easy | [1468-check-if-n-and-its-double-exist](./1468-check-if-n-and-its-double-exist) |
 | 1753 | Path With Minimum Effort | Medium | [1753-path-with-minimum-effort](./1753-path-with-minimum-effort) |
@@ -507,6 +509,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 242 | Valid Anagram | Easy | [242-valid-anagram](./242-valid-anagram) |
 | 347 | Top K Frequent Elements | Medium | [347-top-k-frequent-elements](./347-top-k-frequent-elements) |
 | 349 | Intersection Of Two Arrays | Easy | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
+| 350 | Intersection Of Two Arrays Ii | Easy | [350-intersection-of-two-arrays-ii](./350-intersection-of-two-arrays-ii) |
 | 383 | Ransom Note | Easy | [383-ransom-note](./383-ransom-note) |
 | 438 | Find All Anagrams In A String | Medium | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
 | 454 | 4Sum Ii | Medium | [454-4sum-ii](./454-4sum-ii) |
@@ -838,6 +841,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 295 | Find Median From Data Stream | Hard | [295-find-median-from-data-stream](./295-find-median-from-data-stream) |
 | 347 | Top K Frequent Elements | Medium | [347-top-k-frequent-elements](./347-top-k-frequent-elements) |
 | 349 | Intersection Of Two Arrays | Easy | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
+| 350 | Intersection Of Two Arrays Ii | Easy | [350-intersection-of-two-arrays-ii](./350-intersection-of-two-arrays-ii) |
 | 948 | Sort An Array | Medium | [948-sort-an-array](./948-sort-an-array) |
 | 1014 | K Closest Points To Origin | Medium | [1014-k-closest-points-to-origin](./1014-k-closest-points-to-origin) |
 | 1019 | Squares Of A Sorted Array | Easy | [1019-squares-of-a-sorted-array](./1019-squares-of-a-sorted-array) |
@@ -981,6 +985,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 295 | Find Median From Data Stream | Hard | [295-find-median-from-data-stream](./295-find-median-from-data-stream) |
 | 345 | Reverse Vowels Of A String | Easy | [345-reverse-vowels-of-a-string](./345-reverse-vowels-of-a-string) |
 | 349 | Intersection Of Two Arrays | Easy | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
+| 350 | Intersection Of Two Arrays Ii | Easy | [350-intersection-of-two-arrays-ii](./350-intersection-of-two-arrays-ii) |
 | 680 | Valid Palindrome Ii | Easy | [680-valid-palindrome-ii](./680-valid-palindrome-ii) |
 | 1019 | Squares Of A Sorted Array | Easy | [1019-squares-of-a-sorted-array](./1019-squares-of-a-sorted-array) |
 | 1468 | Check If N And Its Double Exist | Easy | [1468-check-if-n-and-its-double-exist](./1468-check-if-n-and-its-double-exist) |
