@@ -617,6 +617,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1889 | Check If Number Is A Sum Of Powers Of Three | Medium | [1889-check-if-number-is-a-sum-of-powers-of-three](./1889-check-if-number-is-a-sum-of-powers-of-three) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
 | 2083 | Three Divisors | Easy | [2083-three-divisors](./2083-three-divisors) |
+| 2383 | Add Two Integers | Easy | [2383-add-two-integers](./2383-add-two-integers) |
 | 2491 | Smallest Even Multiple | Easy | [2491-smallest-even-multiple](./2491-smallest-even-multiple) |
 | 2507 | Number Of Common Factors | Easy | [2507-number-of-common-factors](./2507-number-of-common-factors) |
 | 2525 | Count Number Of Distinct Integers After Reverse Operations | Medium | [2525-count-number-of-distinct-integers-after-reverse-operations](./2525-count-number-of-distinct-integers-after-reverse-operations) |
