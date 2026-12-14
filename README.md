@@ -885,6 +885,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 125 | Valid Palindrome | Easy | [125-valid-palindrome](./125-valid-palindrome) |
 | 151 | Reverse Words In A String | Medium | [151-reverse-words-in-a-string](./151-reverse-words-in-a-string) |
 | 242 | Valid Anagram | Easy | [242-valid-anagram](./242-valid-anagram) |
+| 345 | Reverse Vowels Of A String | Easy | [345-reverse-vowels-of-a-string](./345-reverse-vowels-of-a-string) |
 | 383 | Ransom Note | Easy | [383-ransom-note](./383-ransom-note) |
 | 412 | Fizz Buzz | Easy | [412-fizz-buzz](./412-fizz-buzz) |
 | 438 | Find All Anagrams In A String | Medium | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
@@ -978,6 +979,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 167 | Two Sum Ii Input Array Is Sorted | Medium | [167-two-sum-ii-input-array-is-sorted](./167-two-sum-ii-input-array-is-sorted) |
 | 202 | Happy Number | Easy | [202-happy-number](./202-happy-number) |
 | 295 | Find Median From Data Stream | Hard | [295-find-median-from-data-stream](./295-find-median-from-data-stream) |
+| 345 | Reverse Vowels Of A String | Easy | [345-reverse-vowels-of-a-string](./345-reverse-vowels-of-a-string) |
 | 349 | Intersection Of Two Arrays | Easy | [349-intersection-of-two-arrays](./349-intersection-of-two-arrays) |
 | 680 | Valid Palindrome Ii | Easy | [680-valid-palindrome-ii](./680-valid-palindrome-ii) |
 | 1019 | Squares Of A Sorted Array | Easy | [1019-squares-of-a-sorted-array](./1019-squares-of-a-sorted-array) |
