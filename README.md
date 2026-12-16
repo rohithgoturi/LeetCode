@@ -72,6 +72,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2525 | Count Number Of Distinct Integers After Reverse Operations | Medium | [2525-count-number-of-distinct-integers-after-reverse-operations](./2525-count-number-of-distinct-integers-after-reverse-operations) |
 | 2552 | Maximum Sum Of Distinct Subarrays With Length K | Medium | [2552-maximum-sum-of-distinct-subarrays-with-length-k](./2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | 2679 | Count Distinct Numbers On Board | Easy | [2679-count-distinct-numbers-on-board](./2679-count-distinct-numbers-on-board) |
+| 2714 | Left And Right Sum Differences | Easy | [2714-left-and-right-sum-differences](./2714-left-and-right-sum-differences) |
 | 2917 | Count Pairs Whose Sum Is Less Than Target | Easy | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
 | 3225 | Length Of Longest Subarray With At Most K Frequency | Medium | [3225-length-of-longest-subarray-with-at-most-k-frequency](./3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -720,6 +721,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 560 | Subarray Sum Equals K | Medium | [560-subarray-sum-equals-k](./560-subarray-sum-equals-k) |
 | 1514 | Minimum Value To Get Positive Step By Step Sum | Easy | [1514-minimum-value-to-get-positive-step-by-step-sum](./1514-minimum-value-to-get-positive-step-by-step-sum) |
 | 1603 | Running Sum Of 1D Array | Easy | [1603-running-sum-of-1d-array](./1603-running-sum-of-1d-array) |
+| 2714 | Left And Right Sum Differences | Easy | [2714-left-and-right-sum-differences](./2714-left-and-right-sum-differences) |
 
 ## Prim's Algorithm
 
