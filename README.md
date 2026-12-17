@@ -61,6 +61,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1677 | Matrix Diagonal Sum | Easy | [1677-matrix-diagonal-sum](./1677-matrix-diagonal-sum) |
 | 1706 | Min Cost To Connect All Points | Medium | [1706-min-cost-to-connect-all-points](./1706-min-cost-to-connect-all-points) |
 | 1753 | Path With Minimum Effort | Medium | [1753-path-with-minimum-effort](./1753-path-with-minimum-effort) |
+| 1895 | Minimum Number Of Operations To Move All Balls To Each Box | Medium | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](./1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2210 | Find Target Indices After Sorting Array | Easy | [2210-find-target-indices-after-sorting-array](./2210-find-target-indices-after-sorting-array) |
@@ -93,6 +94,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
+| 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 78 | Subsets | Medium | [78-subsets](./78-subsets) |
 | 113 | Path Sum Ii | Medium | [113-path-sum-ii](./113-path-sum-ii) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
@@ -202,6 +204,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
 | 20 | Valid Parentheses | Easy | [20-valid-parentheses](./20-valid-parentheses) |
+| 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 886 | Score Of Parentheses | Medium | [886-score-of-parentheses](./886-score-of-parentheses) |
 | 1078 | Remove Outermost Parentheses | Easy | [1078-remove-outermost-parentheses](./1078-remove-outermost-parentheses) |
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
@@ -386,6 +389,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
+| 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 53 | Maximum Subarray | Medium | [53-maximum-subarray](./53-maximum-subarray) |
 | 70 | Climbing Stairs | Easy | [70-climbing-stairs](./70-climbing-stairs) |
 | 118 | Pascals Triangle | Easy | [118-pascals-triangle](./118-pascals-triangle) |
@@ -718,6 +722,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 560 | Subarray Sum Equals K | Medium | [560-subarray-sum-equals-k](./560-subarray-sum-equals-k) |
 | 1514 | Minimum Value To Get Positive Step By Step Sum | Easy | [1514-minimum-value-to-get-positive-step-by-step-sum](./1514-minimum-value-to-get-positive-step-by-step-sum) |
 | 1603 | Running Sum Of 1D Array | Easy | [1603-running-sum-of-1d-array](./1603-running-sum-of-1d-array) |
+| 1895 | Minimum Number Of Operations To Move All Balls To Each Box | Medium | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](./1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | 2714 | Left And Right Sum Differences | Easy | [2714-left-and-right-sum-differences](./2714-left-and-right-sum-differences) |
 
 ## Prim's Algorithm
@@ -881,6 +886,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 13 | Roman To Integer | Easy | [13-roman-to-integer](./13-roman-to-integer) |
 | 14 | Longest Common Prefix | Easy | [14-longest-common-prefix](./14-longest-common-prefix) |
 | 20 | Valid Parentheses | Easy | [20-valid-parentheses](./20-valid-parentheses) |
+| 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 28 | Find The Index Of The First Occurrence In A String | Easy | [28-find-the-index-of-the-first-occurrence-in-a-string](./28-find-the-index-of-the-first-occurrence-in-a-string) |
 | 49 | Group Anagrams | Medium | [49-group-anagrams](./49-group-anagrams) |
 | 67 | Add Binary | Medium | [67-add-binary](./67-add-binary) |
@@ -898,6 +904,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1567 | Maximum Number Of Vowels In A Substring Of Given Length | Medium | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](./1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
 | 1894 | Merge Strings Alternately | Easy | [1894-merge-strings-alternately](./1894-merge-strings-alternately) |
+| 1895 | Minimum Number Of Operations To Move All Balls To Each Box | Medium | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](./1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | 1954 | Replace All Digits With Characters | Easy | [1954-replace-all-digits-with-characters](./1954-replace-all-digits-with-characters) |
 | 2128 | Reverse Prefix Of Word | Easy | [2128-reverse-prefix-of-word](./2128-reverse-prefix-of-word) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
@@ -1000,12 +1007,6 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
 | 4177 | Reverse String Prefix | Easy | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | 4264 | First Matching Character From Both Ends | Easy | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
-
-## Uncategorized
-
-| # | Problem Name | Difficulty | Solution |
-|---|---|---|---|
-| 22 | Generate Parentheses | Unknown | [22-generate-parentheses](./22-generate-parentheses) |
 
 ## Union-Find
 
