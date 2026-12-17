@@ -78,6 +78,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3225 | Length Of Longest Subarray With At Most K Frequency | Medium | [3225-length-of-longest-subarray-with-at-most-k-frequency](./3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
+| 3704 | Count Partitions With Even Sum Difference | Easy | [3704-count-partitions-with-even-sum-difference](./3704-count-partitions-with-even-sum-difference) |
 | 3799 | Unique 3 Digit Even Numbers | Easy | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers) |
 | 3831 | Find X Value Of Array I | Medium | [3831-find-x-value-of-array-i](./3831-find-x-value-of-array-i) |
 | 3869 | Smallest Index With Digit Sum Equal To Index | Easy | [3869-smallest-index-with-digit-sum-equal-to-index](./3869-smallest-index-with-digit-sum-equal-to-index) |
@@ -635,6 +636,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3371 | Harshad Number | Easy | [3371-harshad-number](./3371-harshad-number) |
 | 3626 | Smallest Divisible Digit Product I | Easy | [3626-smallest-divisible-digit-product-i](./3626-smallest-divisible-digit-product-i) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
+| 3704 | Count Partitions With Even Sum Difference | Easy | [3704-count-partitions-with-even-sum-difference](./3704-count-partitions-with-even-sum-difference) |
 | 3831 | Find X Value Of Array I | Medium | [3831-find-x-value-of-array-i](./3831-find-x-value-of-array-i) |
 | 3869 | Smallest Index With Digit Sum Equal To Index | Easy | [3869-smallest-index-with-digit-sum-equal-to-index](./3869-smallest-index-with-digit-sum-equal-to-index) |
 | 4245 | Count Commas In Range | Easy | [4245-count-commas-in-range](./4245-count-commas-in-range) |
@@ -724,6 +726,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1603 | Running Sum Of 1D Array | Easy | [1603-running-sum-of-1d-array](./1603-running-sum-of-1d-array) |
 | 1895 | Minimum Number Of Operations To Move All Balls To Each Box | Medium | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](./1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | 2714 | Left And Right Sum Differences | Easy | [2714-left-and-right-sum-differences](./2714-left-and-right-sum-differences) |
+| 3704 | Count Partitions With Even Sum Difference | Easy | [3704-count-partitions-with-even-sum-difference](./3704-count-partitions-with-even-sum-difference) |
 
 ## Prim's Algorithm
 
