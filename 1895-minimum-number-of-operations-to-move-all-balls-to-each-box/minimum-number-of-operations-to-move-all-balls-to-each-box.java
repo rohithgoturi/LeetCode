@@ -3,16 +3,24 @@ class Solution {
         int n = boxes.length();
         int[] ans = new int[n];
 
+        int balls = 0;
+        int ops = 0;
         for(int i=0; i<n; i++){
-            int count = 0;
+            ans[i] += ops;
 
-            for(int j=0; j<n; j++){
-                if(boxes.charAt(j) == '1'){
-                    count += Math.abs(i-j);
-                }
-            }
+            if(boxes.charAt(i) == '1') balls++;
 
-            ans[i] = count;
+            ops += balls;
+        }
+
+        balls = 0;
+        ops = 0;
+        for(int i=n-1; i>=0; i--){
+            ans[i] += ops;
+
+            if(boxes.charAt(i) == '1') balls++;
+
+            ops += balls;
         }
 
         return ans;
