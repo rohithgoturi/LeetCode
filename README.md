@@ -93,7 +93,6 @@ Automated topic-wise breakdown of solved LeetCode problems.
 
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
-| 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 78 | Subsets | Medium | [78-subsets](./78-subsets) |
 | 113 | Path Sum Ii | Medium | [113-path-sum-ii](./113-path-sum-ii) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
@@ -203,7 +202,6 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
 | 20 | Valid Parentheses | Easy | [20-valid-parentheses](./20-valid-parentheses) |
-| 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 886 | Score Of Parentheses | Medium | [886-score-of-parentheses](./886-score-of-parentheses) |
 | 1078 | Remove Outermost Parentheses | Easy | [1078-remove-outermost-parentheses](./1078-remove-outermost-parentheses) |
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
@@ -388,7 +386,6 @@ Automated topic-wise breakdown of solved LeetCode problems.
 
 | # | Problem Name | Difficulty | Solution |
 |---|---|---|---|
-| 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 53 | Maximum Subarray | Medium | [53-maximum-subarray](./53-maximum-subarray) |
 | 70 | Climbing Stairs | Easy | [70-climbing-stairs](./70-climbing-stairs) |
 | 118 | Pascals Triangle | Easy | [118-pascals-triangle](./118-pascals-triangle) |
@@ -884,7 +881,6 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 13 | Roman To Integer | Easy | [13-roman-to-integer](./13-roman-to-integer) |
 | 14 | Longest Common Prefix | Easy | [14-longest-common-prefix](./14-longest-common-prefix) |
 | 20 | Valid Parentheses | Easy | [20-valid-parentheses](./20-valid-parentheses) |
-| 22 | Generate Parentheses | Medium | [22-generate-parentheses](./22-generate-parentheses) |
 | 28 | Find The Index Of The First Occurrence In A String | Easy | [28-find-the-index-of-the-first-occurrence-in-a-string](./28-find-the-index-of-the-first-occurrence-in-a-string) |
 | 49 | Group Anagrams | Medium | [49-group-anagrams](./49-group-anagrams) |
 | 67 | Add Binary | Medium | [67-add-binary](./67-add-binary) |
@@ -1004,6 +1000,12 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
 | 4177 | Reverse String Prefix | Easy | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | 4264 | First Matching Character From Both Ends | Easy | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
+
+## Uncategorized
+
+| # | Problem Name | Difficulty | Solution |
+|---|---|---|---|
+| 22 | Generate Parentheses | Unknown | [22-generate-parentheses](./22-generate-parentheses) |
 
 ## Union-Find
 
