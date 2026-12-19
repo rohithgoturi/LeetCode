@@ -75,6 +75,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2679 | Count Distinct Numbers On Board | Easy | [2679-count-distinct-numbers-on-board](./2679-count-distinct-numbers-on-board) |
 | 2714 | Left And Right Sum Differences | Easy | [2714-left-and-right-sum-differences](./2714-left-and-right-sum-differences) |
 | 2917 | Count Pairs Whose Sum Is Less Than Target | Easy | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
+| 3194 | Find Words Containing Character | Easy | [3194-find-words-containing-character](./3194-find-words-containing-character) |
 | 3225 | Length Of Longest Subarray With At Most K Frequency | Medium | [3225-length-of-longest-subarray-with-at-most-k-frequency](./3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
@@ -915,6 +916,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2231 | Find First Palindromic String In The Array | Easy | [2231-find-first-palindromic-string-in-the-array](./2231-find-first-palindromic-string-in-the-array) |
 | 2361 | Calculate Digit Sum Of A String | Easy | [2361-calculate-digit-sum-of-a-string](./2361-calculate-digit-sum-of-a-string) |
+| 3194 | Find Words Containing Character | Easy | [3194-find-words-containing-character](./3194-find-words-containing-character) |
 | 3349 | Maximum Length Substring With Two Occurrences | Easy | [3349-maximum-length-substring-with-two-occurrences](./3349-maximum-length-substring-with-two-occurrences) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
 | 3811 | Reverse Degree Of A String | Easy | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
