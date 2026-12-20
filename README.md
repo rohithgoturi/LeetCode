@@ -65,6 +65,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2210 | Find Target Indices After Sorting Array | Easy | [2210-find-target-indices-after-sorting-array](./2210-find-target-indices-after-sorting-array) |
+| 2227 | Sum Of Subarray Ranges | Medium | [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges) |
 | 2231 | Find First Palindromic String In The Array | Easy | [2231-find-first-palindromic-string-in-the-array](./2231-find-first-palindromic-string-in-the-array) |
 | 2254 | Check If Every Row And Column Contains All Numbers | Easy | [2254-check-if-every-row-and-column-contains-all-numbers](./2254-check-if-every-row-and-column-contains-all-numbers) |
 | 2265 | Partition Array According To Given Pivot | Medium | [2265-partition-array-according-to-given-pivot](./2265-partition-array-according-to-given-pivot) |
@@ -699,6 +700,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 503 | Next Greater Element Ii | Medium | [503-next-greater-element-ii](./503-next-greater-element-ii) |
 | 937 | Online Stock Span | Medium | [937-online-stock-span](./937-online-stock-span) |
 | 1305 | Number Of Visible People In A Queue | Hard | [1305-number-of-visible-people-in-a-queue](./1305-number-of-visible-people-in-a-queue) |
+| 2227 | Sum Of Subarray Ranges | Medium | [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges) |
 | 2573 | Remove Nodes From Linked List | Medium | [2573-remove-nodes-from-linked-list](./2573-remove-nodes-from-linked-list) |
 
 ## Number Theory
@@ -881,6 +883,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1305 | Number Of Visible People In A Queue | Hard | [1305-number-of-visible-people-in-a-queue](./1305-number-of-visible-people-in-a-queue) |
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
 | 2128 | Reverse Prefix Of Word | Easy | [2128-reverse-prefix-of-word](./2128-reverse-prefix-of-word) |
+| 2227 | Sum Of Subarray Ranges | Medium | [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges) |
 | 2573 | Remove Nodes From Linked List | Medium | [2573-remove-nodes-from-linked-list](./2573-remove-nodes-from-linked-list) |
 
 ## String
