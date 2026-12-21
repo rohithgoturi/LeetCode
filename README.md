@@ -521,6 +521,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 454 | 4Sum Ii | Medium | [454-4sum-ii](./454-4sum-ii) |
 | 523 | Continuous Subarray Sum | Medium | [523-continuous-subarray-sum](./523-continuous-subarray-sum) |
 | 560 | Subarray Sum Equals K | Medium | [560-subarray-sum-equals-k](./560-subarray-sum-equals-k) |
+| 782 | Jewels And Stones | Easy | [782-jewels-and-stones](./782-jewels-and-stones) |
 | 925 | Construct Binary Tree From Preorder And Postorder Traversal | Medium | [925-construct-binary-tree-from-preorder-and-postorder-traversal](./925-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | 1468 | Check If N And Its Double Exist | Easy | [1468-check-if-n-and-its-double-exist](./1468-check-if-n-and-its-double-exist) |
 | 2254 | Check If Every Row And Column Contains All Numbers | Easy | [2254-check-if-every-row-and-column-contains-all-numbers](./2254-check-if-every-row-and-column-contains-all-numbers) |
@@ -908,6 +909,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 438 | Find All Anagrams In A String | Medium | [438-find-all-anagrams-in-a-string](./438-find-all-anagrams-in-a-string) |
 | 557 | Reverse Words In A String Iii | Easy | [557-reverse-words-in-a-string-iii](./557-reverse-words-in-a-string-iii) |
 | 680 | Valid Palindrome Ii | Easy | [680-valid-palindrome-ii](./680-valid-palindrome-ii) |
+| 782 | Jewels And Stones | Easy | [782-jewels-and-stones](./782-jewels-and-stones) |
 | 886 | Score Of Parentheses | Medium | [886-score-of-parentheses](./886-score-of-parentheses) |
 | 1078 | Remove Outermost Parentheses | Easy | [1078-remove-outermost-parentheses](./1078-remove-outermost-parentheses) |
 | 1567 | Maximum Number Of Vowels In A Substring Of Given Length | Medium | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](./1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
