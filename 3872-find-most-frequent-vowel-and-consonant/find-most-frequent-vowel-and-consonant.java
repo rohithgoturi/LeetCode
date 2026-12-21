@@ -7,19 +7,19 @@ class Solution {
             map.put(ch, map.getOrDefault(ch, 0) + 1);
         }
 
-        int maxVowel = 0;
-        int maxConsonant = 0;
+        int maxV = 0;
+        int maxC = 0;
 
         for (char ch : map.keySet()) {
             if ("aeiou".indexOf(ch) != -1) {
-                maxVowel = Math.max(maxVowel, map.get(ch));
+                maxV = Math.max(maxV, map.get(ch));
             } 
             else {
-                maxConsonant = Math.max(maxConsonant, map.get(ch));
+                maxC = Math.max(maxC, map.get(ch));
             }
 
         }
 
-        return maxVowel + maxConsonant;
+        return maxV + maxC;
     }
 }
