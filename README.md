@@ -93,6 +93,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 4256 | Construct Uniform Parity Array I | Easy | [4256-construct-uniform-parity-array-i](./4256-construct-uniform-parity-array-i) |
 | 4258 | Construct Uniform Parity Array Ii | Medium | [4258-construct-uniform-parity-array-ii](./4258-construct-uniform-parity-array-ii) |
 | 4271 | Find The Degree Of Each Vertex | Easy | [4271-find-the-degree-of-each-vertex](./4271-find-the-degree-of-each-vertex) |
+| 4281 | Score Validator | Easy | [4281-score-validator](./4281-score-validator) |
 
 ## Backtracking
 
@@ -827,6 +828,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
 | 3811 | Reverse Degree Of A String | Easy | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
 | 4171 | Rotate Non Negative Elements | Medium | [4171-rotate-non-negative-elements](./4171-rotate-non-negative-elements) |
+| 4281 | Score Validator | Easy | [4281-score-validator](./4281-score-validator) |
 
 ## Sliding Window
 
@@ -935,6 +937,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3872 | Find Most Frequent Vowel And Consonant | Easy | [3872-find-most-frequent-vowel-and-consonant](./3872-find-most-frequent-vowel-and-consonant) |
 | 4177 | Reverse String Prefix | Easy | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | 4264 | First Matching Character From Both Ends | Easy | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
+| 4281 | Score Validator | Easy | [4281-score-validator](./4281-score-validator) |
 
 ## String Matching
 
