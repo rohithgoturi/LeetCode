@@ -263,6 +263,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 383 | Ransom Note | Easy | [383-ransom-note](./383-ransom-note) |
 | 1396 | Count Servers That Communicate | Medium | [1396-count-servers-that-communicate](./1396-count-servers-that-communicate) |
 | 2525 | Count Number Of Distinct Integers After Reverse Operations | Medium | [2525-count-number-of-distinct-integers-after-reverse-operations](./2525-count-number-of-distinct-integers-after-reverse-operations) |
+| 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | 3872 | Find Most Frequent Vowel And Consonant | Easy | [3872-find-most-frequent-vowel-and-consonant](./3872-find-most-frequent-vowel-and-consonant) |
 
 ## Counting Sort
@@ -493,6 +494,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 11 | Container With Most Water | Medium | [11-container-with-most-water](./11-container-with-most-water) |
 | 680 | Valid Palindrome Ii | Easy | [680-valid-palindrome-ii](./680-valid-palindrome-ii) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
+| 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 
 ## Hash Table
 
@@ -533,6 +535,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | 3349 | Maximum Length Substring With Two Occurrences | Easy | [3349-maximum-length-substring-with-two-occurrences](./3349-maximum-length-substring-with-two-occurrences) |
 | 3799 | Unique 3 Digit Even Numbers | Easy | [3799-unique-3-digit-even-numbers](./3799-unique-3-digit-even-numbers) |
+| 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | 3872 | Find Most Frequent Vowel And Consonant | Easy | [3872-find-most-frequent-vowel-and-consonant](./3872-find-most-frequent-vowel-and-consonant) |
 | 4080 | Smallest Missing Multiple Of K | Easy | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
 | 4107 | Find Missing Elements | Easy | [4107-find-missing-elements](./4107-find-missing-elements) |
@@ -865,6 +868,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2392 | Successful Pairs Of Spells And Potions | Medium | [2392-successful-pairs-of-spells-and-potions](./2392-successful-pairs-of-spells-and-potions) |
 | 2917 | Count Pairs Whose Sum Is Less Than Target | Easy | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | 4107 | Find Missing Elements | Easy | [4107-find-missing-elements](./4107-find-missing-elements) |
 
 ## Stack
@@ -927,6 +931,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3349 | Maximum Length Substring With Two Occurrences | Easy | [3349-maximum-length-substring-with-two-occurrences](./3349-maximum-length-substring-with-two-occurrences) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
 | 3811 | Reverse Degree Of A String | Easy | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
+| 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | 3872 | Find Most Frequent Vowel And Consonant | Easy | [3872-find-most-frequent-vowel-and-consonant](./3872-find-most-frequent-vowel-and-consonant) |
 | 4177 | Reverse String Prefix | Easy | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | 4264 | First Matching Character From Both Ends | Easy | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
