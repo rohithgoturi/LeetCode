@@ -1,12 +1,8 @@
 class Solution {
     public int[] transformArray(int[] nums) {
         int zeros = 0;
-        for(int i=0; i<nums.length; i++){
-            if(nums[i]%2==0){
-                zeros++;
-                nums[i] = 0;
-            }
-            else nums[i] = 1;
+        for(int num : nums) {
+            if(num%2==0) zeros++;
         }
 
         for(int i=0; i<nums.length; i++){
