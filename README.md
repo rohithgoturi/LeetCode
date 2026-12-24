@@ -216,6 +216,12 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1078 | Remove Outermost Parentheses | Easy | [1078-remove-outermost-parentheses](./1078-remove-outermost-parentheses) |
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
 
+## Brainteaser
+
+| # | Problem Name | Difficulty | Solution |
+|---|---|---|---|
+| 319 | Bulb Switcher | Medium | [319-bulb-switcher](./319-bulb-switcher) |
+
 ## Breadth-First Search
 
 | # | Problem Name | Difficulty | Solution |
@@ -620,6 +626,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 202 | Happy Number | Easy | [202-happy-number](./202-happy-number) |
 | 231 | Power Of Two | Easy | [231-power-of-two](./231-power-of-two) |
 | 263 | Ugly Number | Easy | [263-ugly-number](./263-ugly-number) |
+| 319 | Bulb Switcher | Medium | [319-bulb-switcher](./319-bulb-switcher) |
 | 326 | Power Of Three | Easy | [326-power-of-three](./326-power-of-three) |
 | 342 | Power Of Four | Easy | [342-power-of-four](./342-power-of-four) |
 | 367 | Valid Perfect Square | Easy | [367-valid-perfect-square](./367-valid-perfect-square) |
