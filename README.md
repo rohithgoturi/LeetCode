@@ -82,6 +82,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3225 | Length Of Longest Subarray With At Most K Frequency | Medium | [3225-length-of-longest-subarray-with-at-most-k-frequency](./3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
+| 3476 | Find Minimum Operations To Make All Elements Divisible By Three | Easy | [3476-find-minimum-operations-to-make-all-elements-divisible-by-three](./3476-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | 3704 | Count Partitions With Even Sum Difference | Easy | [3704-count-partitions-with-even-sum-difference](./3704-count-partitions-with-even-sum-difference) |
 | 3731 | Sum Of Variable Length Subarrays | Easy | [3731-sum-of-variable-length-subarrays](./3731-sum-of-variable-length-subarrays) |
 | 3778 | Transform Array By Parity | Easy | [3778-transform-array-by-parity](./3778-transform-array-by-parity) |
@@ -657,6 +658,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2812 | Find The Maximum Achievable Number | Easy | [2812-find-the-maximum-achievable-number](./2812-find-the-maximum-achievable-number) |
 | 3172 | Divisible And Non Divisible Sums Difference | Easy | [3172-divisible-and-non-divisible-sums-difference](./3172-divisible-and-non-divisible-sums-difference) |
 | 3371 | Harshad Number | Easy | [3371-harshad-number](./3371-harshad-number) |
+| 3476 | Find Minimum Operations To Make All Elements Divisible By Three | Easy | [3476-find-minimum-operations-to-make-all-elements-divisible-by-three](./3476-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | 3626 | Smallest Divisible Digit Product I | Easy | [3626-smallest-divisible-digit-product-i](./3626-smallest-divisible-digit-product-i) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
 | 3704 | Count Partitions With Even Sum Difference | Easy | [3704-count-partitions-with-even-sum-difference](./3704-count-partitions-with-even-sum-difference) |
