@@ -1045,6 +1045,12 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 4177 | Reverse String Prefix | Easy | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | 4264 | First Matching Character From Both Ends | Easy | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
 
+## Uncategorized
+
+| # | Problem Name | Difficulty | Solution |
+|---|---|---|---|
+| 4510 | Total Character Score | Easy | [4510-total-character-score](./4510-total-character-score) |
+
 ## Union-Find
 
 | # | Problem Name | Difficulty | Solution |
