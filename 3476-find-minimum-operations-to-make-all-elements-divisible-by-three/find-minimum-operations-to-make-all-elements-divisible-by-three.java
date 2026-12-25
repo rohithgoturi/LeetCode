@@ -3,8 +3,7 @@ class Solution {
         int ans = 0;
 
         for(int n : nums){
-            int ops = n % 3;
-            ans += Math.min(ops, Math.abs(3-ops));
+            if(n%3 != 0) ans++;
         }
 
         return ans;
