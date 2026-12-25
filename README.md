@@ -64,6 +64,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1753 | Path With Minimum Effort | Medium | [1753-path-with-minimum-effort](./1753-path-with-minimum-effort) |
 | 1895 | Minimum Number Of Operations To Move All Balls To Each Box | Medium | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](./1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
+| 2048 | Build Array From Permutation | Easy | [2048-build-array-from-permutation](./2048-build-array-from-permutation) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2210 | Find Target Indices After Sorting Array | Easy | [2210-find-target-indices-after-sorting-array](./2210-find-target-indices-after-sorting-array) |
 | 2227 | Sum Of Subarray Ranges | Medium | [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges) |
@@ -832,6 +833,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 412 | Fizz Buzz | Easy | [412-fizz-buzz](./412-fizz-buzz) |
 | 682 | Baseball Game | Easy | [682-baseball-game](./682-baseball-game) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
+| 2048 | Build Array From Permutation | Easy | [2048-build-array-from-permutation](./2048-build-array-from-permutation) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
 | 2265 | Partition Array According To Given Pivot | Medium | [2265-partition-array-according-to-given-pivot](./2265-partition-array-according-to-given-pivot) |
 | 2271 | Rearrange Array Elements By Sign | Medium | [2271-rearrange-array-elements-by-sign](./2271-rearrange-array-elements-by-sign) |
