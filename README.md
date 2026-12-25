@@ -91,6 +91,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3869 | Smallest Index With Digit Sum Equal To Index | Easy | [3869-smallest-index-with-digit-sum-equal-to-index](./3869-smallest-index-with-digit-sum-equal-to-index) |
 | 4033 | Longest Subsequence With Non Zero Bitwise Xor | Medium | [4033-longest-subsequence-with-non-zero-bitwise-xor](./4033-longest-subsequence-with-non-zero-bitwise-xor) |
 | 4041 | Climbing Stairs Ii | Medium | [4041-climbing-stairs-ii](./4041-climbing-stairs-ii) |
+| 4058 | Compute Alternating Sum | Easy | [4058-compute-alternating-sum](./4058-compute-alternating-sum) |
 | 4080 | Smallest Missing Multiple Of K | Easy | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
 | 4107 | Find Missing Elements | Easy | [4107-find-missing-elements](./4107-find-missing-elements) |
 | 4171 | Rotate Non Negative Elements | Medium | [4171-rotate-non-negative-elements](./4171-rotate-non-negative-elements) |
@@ -843,6 +844,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2679 | Count Distinct Numbers On Board | Easy | [2679-count-distinct-numbers-on-board](./2679-count-distinct-numbers-on-board) |
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
 | 3811 | Reverse Degree Of A String | Easy | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
+| 4058 | Compute Alternating Sum | Easy | [4058-compute-alternating-sum](./4058-compute-alternating-sum) |
 | 4171 | Rotate Non Negative Elements | Medium | [4171-rotate-non-negative-elements](./4171-rotate-non-negative-elements) |
 | 4281 | Score Validator | Easy | [4281-score-validator](./4281-score-validator) |
 
