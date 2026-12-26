@@ -1,16 +1,16 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
 
-        int[] freq = new int[101];
+        boolean[] status = new boolean[101];
 
         for (int bulb : bulbs) {
-            freq[bulb]++;
+            status[bulb] = !status[bulb];
         }
 
         List<Integer> ans = new ArrayList<>();
 
         for (int i = 1; i <= 100; i++) {
-            if (freq[i] % 2 != 0) {
+            if (status[i]) {
                 ans.add(i);
             }
         }
