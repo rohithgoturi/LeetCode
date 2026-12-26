@@ -95,6 +95,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 4080 | Smallest Missing Multiple Of K | Easy | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
 | 4107 | Find Missing Elements | Easy | [4107-find-missing-elements](./4107-find-missing-elements) |
 | 4171 | Rotate Non Negative Elements | Medium | [4171-rotate-non-negative-elements](./4171-rotate-non-negative-elements) |
+| 4212 | Toggle Light Bulbs | Easy | [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 | 4256 | Construct Uniform Parity Array I | Easy | [4256-construct-uniform-parity-array-i](./4256-construct-uniform-parity-array-i) |
 | 4258 | Construct Uniform Parity Array Ii | Medium | [4258-construct-uniform-parity-array-ii](./4258-construct-uniform-parity-array-ii) |
 | 4271 | Find The Degree Of Each Vertex | Easy | [4271-find-the-degree-of-each-vertex](./4271-find-the-degree-of-each-vertex) |
@@ -554,6 +555,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3872 | Find Most Frequent Vowel And Consonant | Easy | [3872-find-most-frequent-vowel-and-consonant](./3872-find-most-frequent-vowel-and-consonant) |
 | 4080 | Smallest Missing Multiple Of K | Easy | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
 | 4107 | Find Missing Elements | Easy | [4107-find-missing-elements](./4107-find-missing-elements) |
+| 4212 | Toggle Light Bulbs | Easy | [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 
 ## Heap (Priority Queue)
 
@@ -846,6 +848,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3811 | Reverse Degree Of A String | Easy | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
 | 4058 | Compute Alternating Sum | Easy | [4058-compute-alternating-sum](./4058-compute-alternating-sum) |
 | 4171 | Rotate Non Negative Elements | Medium | [4171-rotate-non-negative-elements](./4171-rotate-non-negative-elements) |
+| 4212 | Toggle Light Bulbs | Easy | [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 | 4281 | Score Validator | Easy | [4281-score-validator](./4281-score-validator) |
 
 ## Sliding Window
@@ -892,6 +895,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3778 | Transform Array By Parity | Easy | [3778-transform-array-by-parity](./3778-transform-array-by-parity) |
 | 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | 4107 | Find Missing Elements | Easy | [4107-find-missing-elements](./4107-find-missing-elements) |
+| 4212 | Toggle Light Bulbs | Easy | [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 
 ## Stack
 
