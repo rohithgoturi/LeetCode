@@ -672,6 +672,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 4248 | Count Commas In Range Ii | Medium | [4248-count-commas-in-range-ii](./4248-count-commas-in-range-ii) |
 | 4256 | Construct Uniform Parity Array I | Easy | [4256-construct-uniform-parity-array-i](./4256-construct-uniform-parity-array-i) |
 | 4258 | Construct Uniform Parity Array Ii | Medium | [4258-construct-uniform-parity-array-ii](./4258-construct-uniform-parity-array-ii) |
+| 4275 | Traffic Signal Color | Easy | [4275-traffic-signal-color](./4275-traffic-signal-color) |
 
 ## Matrix
 
@@ -851,6 +852,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 4171 | Rotate Non Negative Elements | Medium | [4171-rotate-non-negative-elements](./4171-rotate-non-negative-elements) |
 | 4212 | Toggle Light Bulbs | Easy | [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 | 4216 | Weighted Word Mapping | Easy | [4216-weighted-word-mapping](./4216-weighted-word-mapping) |
+| 4275 | Traffic Signal Color | Easy | [4275-traffic-signal-color](./4275-traffic-signal-color) |
 | 4281 | Score Validator | Easy | [4281-score-validator](./4281-score-validator) |
 
 ## Sliding Window
@@ -964,6 +966,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 4177 | Reverse String Prefix | Easy | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | 4216 | Weighted Word Mapping | Easy | [4216-weighted-word-mapping](./4216-weighted-word-mapping) |
 | 4264 | First Matching Character From Both Ends | Easy | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
+| 4275 | Traffic Signal Color | Easy | [4275-traffic-signal-color](./4275-traffic-signal-color) |
 | 4281 | Score Validator | Easy | [4281-score-validator](./4281-score-validator) |
 
 ## String Matching
