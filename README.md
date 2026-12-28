@@ -509,6 +509,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 |---|---|---|---|
 | 11 | Container With Most Water | Medium | [11-container-with-most-water](./11-container-with-most-water) |
 | 680 | Valid Palindrome Ii | Easy | [680-valid-palindrome-ii](./680-valid-palindrome-ii) |
+| 2264 | Minimum Sum Of Four Digit Number After Splitting Digits | Easy | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](./2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
 | 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 
@@ -651,6 +652,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1889 | Check If Number Is A Sum Of Powers Of Three | Medium | [1889-check-if-number-is-a-sum-of-powers-of-three](./1889-check-if-number-is-a-sum-of-powers-of-three) |
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
 | 2083 | Three Divisors | Easy | [2083-three-divisors](./2083-three-divisors) |
+| 2264 | Minimum Sum Of Four Digit Number After Splitting Digits | Easy | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](./2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | 2383 | Add Two Integers | Easy | [2383-add-two-integers](./2383-add-two-integers) |
 | 2491 | Smallest Even Multiple | Easy | [2491-smallest-even-multiple](./2491-smallest-even-multiple) |
 | 2507 | Number Of Common Factors | Easy | [2507-number-of-common-factors](./2507-number-of-common-factors) |
@@ -893,6 +895,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1468 | Check If N And Its Double Exist | Easy | [1468-check-if-n-and-its-double-exist](./1468-check-if-n-and-its-double-exist) |
 | 1482 | How Many Numbers Are Smaller Than The Current Number | Easy | [1482-how-many-numbers-are-smaller-than-the-current-number](./1482-how-many-numbers-are-smaller-than-the-current-number) |
 | 2210 | Find Target Indices After Sorting Array | Easy | [2210-find-target-indices-after-sorting-array](./2210-find-target-indices-after-sorting-array) |
+| 2264 | Minimum Sum Of Four Digit Number After Splitting Digits | Easy | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](./2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | 2392 | Successful Pairs Of Spells And Potions | Medium | [2392-successful-pairs-of-spells-and-potions](./2392-successful-pairs-of-spells-and-potions) |
 | 2917 | Count Pairs Whose Sum Is Less Than Target | Easy | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
