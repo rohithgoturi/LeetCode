@@ -80,6 +80,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2917 | Count Pairs Whose Sum Is Less Than Target | Easy | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
 | 3194 | Find Words Containing Character | Easy | [3194-find-words-containing-character](./3194-find-words-containing-character) |
 | 3225 | Length Of Longest Subarray With At Most K Frequency | Medium | [3225-length-of-longest-subarray-with-at-most-k-frequency](./3225-length-of-longest-subarray-with-at-most-k-frequency) |
+| 3226 | Minimum Number Game | Easy | [3226-minimum-number-game](./3226-minimum-number-game) |
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
 | 3476 | Find Minimum Operations To Make All Elements Divisible By Three | Easy | [3476-find-minimum-operations-to-make-all-elements-divisible-by-three](./3476-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -573,6 +574,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1014 | K Closest Points To Origin | Medium | [1014-k-closest-points-to-origin](./1014-k-closest-points-to-origin) |
 | 1325 | Path With Maximum Probability | Medium | [1325-path-with-maximum-probability](./1325-path-with-maximum-probability) |
 | 1753 | Path With Minimum Effort | Medium | [1753-path-with-minimum-effort](./1753-path-with-minimum-effort) |
+| 3226 | Minimum Number Game | Easy | [3226-minimum-number-game](./3226-minimum-number-game) |
 
 ## K-D Tree
 
@@ -848,6 +850,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2271 | Rearrange Array Elements By Sign | Medium | [2271-rearrange-array-elements-by-sign](./2271-rearrange-array-elements-by-sign) |
 | 2361 | Calculate Digit Sum Of A String | Easy | [2361-calculate-digit-sum-of-a-string](./2361-calculate-digit-sum-of-a-string) |
 | 2679 | Count Distinct Numbers On Board | Easy | [2679-count-distinct-numbers-on-board](./2679-count-distinct-numbers-on-board) |
+| 3226 | Minimum Number Game | Easy | [3226-minimum-number-game](./3226-minimum-number-game) |
 | 3347 | Distribute Elements Into Two Arrays I | Easy | [3347-distribute-elements-into-two-arrays-i](./3347-distribute-elements-into-two-arrays-i) |
 | 3811 | Reverse Degree Of A String | Easy | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
 | 4058 | Compute Alternating Sum | Easy | [4058-compute-alternating-sum](./4058-compute-alternating-sum) |
@@ -898,6 +901,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 2264 | Minimum Sum Of Four Digit Number After Splitting Digits | Easy | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](./2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | 2392 | Successful Pairs Of Spells And Potions | Medium | [2392-successful-pairs-of-spells-and-potions](./2392-successful-pairs-of-spells-and-potions) |
 | 2917 | Count Pairs Whose Sum Is Less Than Target | Easy | [2917-count-pairs-whose-sum-is-less-than-target](./2917-count-pairs-whose-sum-is-less-than-target) |
+| 3226 | Minimum Number Game | Easy | [3226-minimum-number-game](./3226-minimum-number-game) |
 | 3236 | Smallest Missing Integer Greater Than Sequential Prefix Sum | Easy | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](./3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | 3778 | Transform Array By Parity | Easy | [3778-transform-array-by-parity](./3778-transform-array-by-parity) |
 | 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
