@@ -557,6 +557,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | 3872 | Find Most Frequent Vowel And Consonant | Easy | [3872-find-most-frequent-vowel-and-consonant](./3872-find-most-frequent-vowel-and-consonant) |
 | 4080 | Smallest Missing Multiple Of K | Easy | [4080-smallest-missing-multiple-of-k](./4080-smallest-missing-multiple-of-k) |
+| 4087 | Maximum Substrings With Distinct Start | Medium | [4087-maximum-substrings-with-distinct-start](./4087-maximum-substrings-with-distinct-start) |
 | 4107 | Find Missing Elements | Easy | [4107-find-missing-elements](./4107-find-missing-elements) |
 | 4212 | Toggle Light Bulbs | Easy | [4212-toggle-light-bulbs](./4212-toggle-light-bulbs) |
 
@@ -970,6 +971,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3811 | Reverse Degree Of A String | Easy | [3811-reverse-degree-of-a-string](./3811-reverse-degree-of-a-string) |
 | 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | 3872 | Find Most Frequent Vowel And Consonant | Easy | [3872-find-most-frequent-vowel-and-consonant](./3872-find-most-frequent-vowel-and-consonant) |
+| 4087 | Maximum Substrings With Distinct Start | Medium | [4087-maximum-substrings-with-distinct-start](./4087-maximum-substrings-with-distinct-start) |
 | 4177 | Reverse String Prefix | Easy | [4177-reverse-string-prefix](./4177-reverse-string-prefix) |
 | 4216 | Weighted Word Mapping | Easy | [4216-weighted-word-mapping](./4216-weighted-word-mapping) |
 | 4264 | First Matching Character From Both Ends | Easy | [4264-first-matching-character-from-both-ends](./4264-first-matching-character-from-both-ends) |
