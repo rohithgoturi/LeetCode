@@ -956,6 +956,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 782 | Jewels And Stones | Easy | [782-jewels-and-stones](./782-jewels-and-stones) |
 | 886 | Score Of Parentheses | Medium | [886-score-of-parentheses](./886-score-of-parentheses) |
 | 1078 | Remove Outermost Parentheses | Easy | [1078-remove-outermost-parentheses](./1078-remove-outermost-parentheses) |
+| 1205 | Defanging An Ip Address | Easy | [1205-defanging-an-ip-address](./1205-defanging-an-ip-address) |
 | 1567 | Maximum Number Of Vowels In A Substring Of Given Length | Medium | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](./1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
 | 1894 | Merge Strings Alternately | Easy | [1894-merge-strings-alternately](./1894-merge-strings-alternately) |
