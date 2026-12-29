@@ -510,6 +510,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 |---|---|---|---|
 | 11 | Container With Most Water | Medium | [11-container-with-most-water](./11-container-with-most-water) |
 | 680 | Valid Palindrome Ii | Easy | [680-valid-palindrome-ii](./680-valid-palindrome-ii) |
+| 1807 | Partitioning Into Minimum Number Of Deci Binary Numbers | Medium | [1807-partitioning-into-minimum-number-of-deci-binary-numbers](./1807-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | 2264 | Minimum Sum Of Four Digit Number After Splitting Digits | Easy | [2264-minimum-sum-of-four-digit-number-after-splitting-digits](./2264-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
 | 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -959,6 +960,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1205 | Defanging An Ip Address | Easy | [1205-defanging-an-ip-address](./1205-defanging-an-ip-address) |
 | 1567 | Maximum Number Of Vowels In A Substring Of Given Length | Medium | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](./1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | 1737 | Maximum Nesting Depth Of The Parentheses | Easy | [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses) |
+| 1807 | Partitioning Into Minimum Number Of Deci Binary Numbers | Medium | [1807-partitioning-into-minimum-number-of-deci-binary-numbers](./1807-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | 1894 | Merge Strings Alternately | Easy | [1894-merge-strings-alternately](./1894-merge-strings-alternately) |
 | 1895 | Minimum Number Of Operations To Move All Balls To Each Box | Medium | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](./1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | 1954 | Replace All Digits With Characters | Easy | [1954-replace-all-digits-with-characters](./1954-replace-all-digits-with-characters) |
