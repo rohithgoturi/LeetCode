@@ -66,6 +66,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1951 | Find The Winner Of The Circular Game | Medium | [1951-find-the-winner-of-the-circular-game](./1951-find-the-winner-of-the-circular-game) |
 | 2048 | Build Array From Permutation | Easy | [2048-build-array-from-permutation](./2048-build-array-from-permutation) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
+| 2163 | Kth Distinct String In An Array | Easy | [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | 2210 | Find Target Indices After Sorting Array | Easy | [2210-find-target-indices-after-sorting-array](./2210-find-target-indices-after-sorting-array) |
 | 2227 | Sum Of Subarray Ranges | Medium | [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges) |
 | 2231 | Find First Palindromic String In The Array | Easy | [2231-find-first-palindromic-string-in-the-array](./2231-find-first-palindromic-string-in-the-array) |
@@ -277,6 +278,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 347 | Top K Frequent Elements | Medium | [347-top-k-frequent-elements](./347-top-k-frequent-elements) |
 | 383 | Ransom Note | Easy | [383-ransom-note](./383-ransom-note) |
 | 1396 | Count Servers That Communicate | Medium | [1396-count-servers-that-communicate](./1396-count-servers-that-communicate) |
+| 2163 | Kth Distinct String In An Array | Easy | [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | 2525 | Count Number Of Distinct Integers After Reverse Operations | Medium | [2525-count-number-of-distinct-integers-after-reverse-operations](./2525-count-number-of-distinct-integers-after-reverse-operations) |
 | 3778 | Transform Array By Parity | Easy | [3778-transform-array-by-parity](./3778-transform-array-by-parity) |
 | 3871 | Minimum Deletions For At Most K Distinct Characters | Easy | [3871-minimum-deletions-for-at-most-k-distinct-characters](./3871-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -547,6 +549,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 925 | Construct Binary Tree From Preorder And Postorder Traversal | Medium | [925-construct-binary-tree-from-preorder-and-postorder-traversal](./925-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | 1468 | Check If N And Its Double Exist | Easy | [1468-check-if-n-and-its-double-exist](./1468-check-if-n-and-its-double-exist) |
 | 1482 | How Many Numbers Are Smaller Than The Current Number | Easy | [1482-how-many-numbers-are-smaller-than-the-current-number](./1482-how-many-numbers-are-smaller-than-the-current-number) |
+| 2163 | Kth Distinct String In An Array | Easy | [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | 2254 | Check If Every Row And Column Contains All Numbers | Easy | [2254-check-if-every-row-and-column-contains-all-numbers](./2254-check-if-every-row-and-column-contains-all-numbers) |
 | 2525 | Count Number Of Distinct Integers After Reverse Operations | Medium | [2525-count-number-of-distinct-integers-after-reverse-operations](./2525-count-number-of-distinct-integers-after-reverse-operations) |
 | 2552 | Maximum Sum Of Distinct Subarrays With Length K | Medium | [2552-maximum-sum-of-distinct-subarrays-with-length-k](./2552-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -966,6 +969,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1954 | Replace All Digits With Characters | Easy | [1954-replace-all-digits-with-characters](./1954-replace-all-digits-with-characters) |
 | 2128 | Reverse Prefix Of Word | Easy | [2128-reverse-prefix-of-word](./2128-reverse-prefix-of-word) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
+| 2163 | Kth Distinct String In An Array | Easy | [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | 2231 | Find First Palindromic String In The Array | Easy | [2231-find-first-palindromic-string-in-the-array](./2231-find-first-palindromic-string-in-the-array) |
 | 2361 | Calculate Digit Sum Of A String | Easy | [2361-calculate-digit-sum-of-a-string](./2361-calculate-digit-sum-of-a-string) |
 | 3194 | Find Words Containing Character | Easy | [3194-find-words-containing-character](./3194-find-words-containing-character) |
