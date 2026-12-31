@@ -675,6 +675,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 3626 | Smallest Divisible Digit Product I | Easy | [3626-smallest-divisible-digit-product-i](./3626-smallest-divisible-digit-product-i) |
 | 3635 | Smallest Divisible Digit Product Ii | Hard | [3635-smallest-divisible-digit-product-ii](./3635-smallest-divisible-digit-product-ii) |
 | 3704 | Count Partitions With Even Sum Difference | Easy | [3704-count-partitions-with-even-sum-difference](./3704-count-partitions-with-even-sum-difference) |
+| 3830 | Find Closest Person | Easy | [3830-find-closest-person](./3830-find-closest-person) |
 | 3831 | Find X Value Of Array I | Medium | [3831-find-x-value-of-array-i](./3831-find-x-value-of-array-i) |
 | 3869 | Smallest Index With Digit Sum Equal To Index | Easy | [3869-smallest-index-with-digit-sum-equal-to-index](./3869-smallest-index-with-digit-sum-equal-to-index) |
 | 4245 | Count Commas In Range | Easy | [4245-count-commas-in-range](./4245-count-commas-in-range) |
