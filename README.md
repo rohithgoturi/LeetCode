@@ -549,6 +549,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 925 | Construct Binary Tree From Preorder And Postorder Traversal | Medium | [925-construct-binary-tree-from-preorder-and-postorder-traversal](./925-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | 1468 | Check If N And Its Double Exist | Easy | [1468-check-if-n-and-its-double-exist](./1468-check-if-n-and-its-double-exist) |
 | 1482 | How Many Numbers Are Smaller Than The Current Number | Easy | [1482-how-many-numbers-are-smaller-than-the-current-number](./1482-how-many-numbers-are-smaller-than-the-current-number) |
+| 1904 | Second Largest Digit In A String | Easy | [1904-second-largest-digit-in-a-string](./1904-second-largest-digit-in-a-string) |
 | 2163 | Kth Distinct String In An Array | Easy | [2163-kth-distinct-string-in-an-array](./2163-kth-distinct-string-in-an-array) |
 | 2254 | Check If Every Row And Column Contains All Numbers | Easy | [2254-check-if-every-row-and-column-contains-all-numbers](./2254-check-if-every-row-and-column-contains-all-numbers) |
 | 2525 | Count Number Of Distinct Integers After Reverse Operations | Medium | [2525-count-number-of-distinct-integers-after-reverse-operations](./2525-count-number-of-distinct-integers-after-reverse-operations) |
@@ -967,6 +968,7 @@ Automated topic-wise breakdown of solved LeetCode problems.
 | 1807 | Partitioning Into Minimum Number Of Deci Binary Numbers | Medium | [1807-partitioning-into-minimum-number-of-deci-binary-numbers](./1807-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | 1894 | Merge Strings Alternately | Easy | [1894-merge-strings-alternately](./1894-merge-strings-alternately) |
 | 1895 | Minimum Number Of Operations To Move All Balls To Each Box | Medium | [1895-minimum-number-of-operations-to-move-all-balls-to-each-box](./1895-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| 1904 | Second Largest Digit In A String | Easy | [1904-second-largest-digit-in-a-string](./1904-second-largest-digit-in-a-string) |
 | 1954 | Replace All Digits With Characters | Easy | [1954-replace-all-digits-with-characters](./1954-replace-all-digits-with-characters) |
 | 2128 | Reverse Prefix Of Word | Easy | [2128-reverse-prefix-of-word](./2128-reverse-prefix-of-word) |
 | 2137 | Final Value Of Variable After Performing Operations | Easy | [2137-final-value-of-variable-after-performing-operations](./2137-final-value-of-variable-after-performing-operations) |
